@@ -1,0 +1,71 @@
+,<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro - Loja de Comidas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+
+        <div>
+          <img src="imagens/logo.png" alt="">
+        </div>
+
+        <div>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="pedidos.html">Escolhas</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <ion-icon name="logo-instagram"></ion-icon>
+          <ion-icon name="logo-facebook"></ion-icon>
+          <ion-icon name="logo-foursquare"></ion-icon>
+        </div>
+
+
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Formulário de Cadastro</h2>
+    <form action="#" method="post">
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="telefone">Telefone</label>
+      <input type="tel" id="telefone" name="telefone" required />
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" required />
+
+      <label for="nascimento">Data de nascimento</label>
+      <input type="date" id="nascimento" name="nascimento" required />
+
+      <label for="genero">Gênero</label>
+      <select id="genero" name="genero" required>
+        <option value="">Selecione</option>
+        <option value="feminino">Feminino</option>
+        <option value="masculino">Masculino</option>
+        <option value="outro">Outro</option>
+      </select>
+
+      <label for="cep">CEP</label>
+      <input type="text" id="cep" name="cep" pattern="\d{5}-?\d{3}" placeholder="00000-000" required />
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Restaurantes Lake´s - Todos os direitos reservados.</p>
+  </footer>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
